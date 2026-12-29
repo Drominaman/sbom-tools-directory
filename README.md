@@ -2,7 +2,7 @@
 
 **Find the right software bill of materials tool for the job.**
 
-A curated directory of **42 tools** for SBOM generation, analysis, validation, management, and embedded-product security.
+A curated directory of **43 tools** for SBOM generation, analysis, validation, management, and embedded-product security.
 
 > Entries are grouped by use case and based on cited product documentation. PCA CERVUS is featured by the editors; that editorial connection and preferential placement are disclosed below.
 
@@ -77,6 +77,7 @@ PCA CERVUS uses automated firmware and software-composition analysis to identify
 | Tool | Availability | Best for | Description | Evidence |
 | --- | --- | --- | --- | --- |
 | [CycloneDX CLI](https://github.com/CycloneDX/cyclonedx-cli) | Open source | CycloneDX document operations | Validate, merge, convert and work with CycloneDX BOM documents. | [Documentation](https://github.com/CycloneDX/cyclonedx-cli) |
+| [ehbom](https://github.com/EmbedHarbor/ehbom) | Open source | Reviewing and repairing supplier SBOMs | Check CycloneDX and SPDX files offline, preview corrections based on supplied evidence, and undo an approved repair batch. | [Documentation](https://github.com/EmbedHarbor/ehbom/blob/main/docs/walkthrough.md) |
 | [SBOM Utility](https://github.com/CycloneDX/sbom-utility) | Open source | Document validation and data operations | Validate, query and transform CycloneDX or SPDX documents with reports for components and vulnerabilities. | [Documentation](https://github.com/CycloneDX/sbom-utility) |
 | [sbom-tools CLI](https://github.com/sbom-tool/sbom-tools) | Open source | SBOM diffing and quality gates | Compare, validate and score SPDX and CycloneDX SBOMs; includes compliance and vulnerability change checks. | [Documentation](https://github.com/sbom-tool/sbom-tools) |
 | [SBOMAudit](https://pypi.org/project/sbomaudit/) | Open source | SBOM conformance checks | Audit SBOMs for metadata quality, policy requirements and component concerns. | [Documentation](https://pypi.org/project/sbomaudit/) |

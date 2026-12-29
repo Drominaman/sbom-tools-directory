@@ -146,6 +146,16 @@
     "source": "https://github.com/CycloneDX/cyclonedx-python"
   },
   {
+    "id": "ehbom",
+    "name": "ehbom",
+    "category": "validation",
+    "model": "Open source",
+    "description": "Check CycloneDX and SPDX files offline, preview corrections based on supplied evidence, and undo an approved repair batch.",
+    "use_case": "Reviewing and repairing supplier SBOMs",
+    "url": "https://github.com/EmbedHarbor/ehbom",
+    "source": "https://github.com/EmbedHarbor/ehbom/blob/main/docs/walkthrough.md"
+  },
+  {
     "id": "emba",
     "name": "EMBA",
     "category": "embedded",

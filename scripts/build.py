@@ -7,14 +7,14 @@ p=argparse.ArgumentParser()
 p.add_argument("--check", action="store_true")
 a=p.parse_args()
 data=json.loads((ROOT/"data/tools.json").read_text(encoding="utf-8"))
-pattern=r'(window\\.SBOM_TOOLS\\s*=\\s*)\\[[\\s\\S]*?\\](;?\\s*</script>)'
+pattern=r'(window\.SBOM_TOOLS\s*=\s*)\[[\s\S]*?\](;?\s*</script>)'
 template=(ROOT/"templates/index.html").read_text(encoding="utf-8")
 blob=json.dumps(data, ensure_ascii=False, separators=(",",":"))
 site,count=re.subn(pattern,lambda m:m.group(1)+blob+m.group(2),template,count=1)
 if count!=1:raise SystemExit("Cannot find catalog in site template")
 buf=io.StringIO(newline="")
 cols=["name","category","model","description","use_case","url","source"]
-w=csv.DictWriter(buf,fieldnames=cols,lineterminator="\\n")
+w=csv.DictWriter(buf,fieldnames=cols,lineterminator="\n")
 w.writeheader()
 for record in data:w.writerow({key:record.get(key,"") for key in cols})
 outputs={"docs/index.html":site,"docs/tools.csv":buf.getvalue()}
